@@ -19,6 +19,12 @@ donut chatrt 2 bg color #e0e6f0
 #ab6ba6
 #913d88
 
+donut chart combination blue shades
+    
+#1e88e5 !important     purple
+#26c6da !important     light blue
+
+
 
 card color
 #55c7fc
@@ -49,3 +55,4 @@ background-color: rgb(51, 181, 229); or #33b5e5 !important    light blue
 #4285f4 !important  dark blue
 #ff3547 !important     red
 #29b6f6 !important    light blue shade
+#7a6af8    purple
