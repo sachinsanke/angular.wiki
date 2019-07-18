@@ -21,9 +21,9 @@ donut chatrt 2 bg color #e0e6f0
 
 donut chart combination blue shades
     
-#1e88e5 !important     purple
+#1e88e5 !important     blue
 #26c6da !important     light blue
-
+#7a6af8    purple
 
 
 card color
