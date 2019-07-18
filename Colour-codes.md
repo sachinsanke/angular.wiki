@@ -10,3 +10,11 @@ donut chart color background color: #3d728c
 #f4874b
 #f46a4e
 #36688d
+
+
+donut chatrt 2 bg color #e0e6f0
+#ae7cbd
+#aa90b4
+#c5c4d5
+#ab6ba6
+#913d88
