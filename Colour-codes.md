@@ -47,3 +47,4 @@ another blue combination
 background-color: rgb(51, 181, 229); or #33b5e5 !important    light blue
 #4285f4 !important  dark blue
 #ff3547 !important     red
+#29b6f6 !important    light blue shade
