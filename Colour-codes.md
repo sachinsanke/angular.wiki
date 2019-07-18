@@ -29,3 +29,7 @@ background-image: linear-gradient(40deg, rgb(69, 202, 252), rgb(48, 63, 159)); b
 
 background-image: linear-gradient(40deg, rgb(69, 202, 252), rgb(48, 63, 159));
 background-color: transparent;
+
+
+pink #fc685f !important
+#4285f4 !important
