@@ -33,3 +33,4 @@ background-color: transparent;
 
 pink #fc685f !important
 #4285f4 !important
+#29b6f6 !important blue shade
