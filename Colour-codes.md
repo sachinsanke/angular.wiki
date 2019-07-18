@@ -23,6 +23,8 @@ donut chart combination blue shades
 https://www.wrappixel.com/demos/angular-admin-templates/material-angular/minisidebar/dashboards/dashboard1
 
 https://www.wrappixel.com/demos/angular-admin-templates/material-angular/minisidebar/charts/chartistjs
+
+cards : https://www.wrappixel.com/demos/angular-admin-templates/material-angular/minisidebar/material/cards
     
 #1e88e5 !important     blue
 #26c6da !important     light blue
