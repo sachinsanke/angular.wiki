@@ -34,6 +34,7 @@ background-color: transparent;
 pink #fc685f !important
 #4285f4 !important
 #29b6f6 !important blue shade
+background-color: rgb(255, 187, 51);   yellow
 
 
 great combinations with blue  https://angularexpo.com/material-dashboard/
