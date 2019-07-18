@@ -40,3 +40,10 @@ great combinations with blue  https://angularexpo.com/material-dashboard/
 #42A5F5   twitter
 #3F51B5   facebook
 #007BB5   instagram
+
+
+another blue combination
+
+background-color: rgb(51, 181, 229); or #33b5e5 !important    light blue
+#4285f4 !important  dark blue
+#ff3547 !important     red
