@@ -24,6 +24,7 @@ donut chart combination blue shades
 #1e88e5 !important     blue
 #26c6da !important     light blue
 #7a6af8    purple
+#7a6af8
 
 
 card color
