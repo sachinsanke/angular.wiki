@@ -18,3 +18,14 @@ donut chatrt 2 bg color #e0e6f0
 #c5c4d5
 #ab6ba6
 #913d88
+
+
+card color
+#55c7fc
+light-blue
+warning-color      yellowish
+primary-color     dark blue
+background-image: linear-gradient(40deg, rgb(69, 202, 252), rgb(48, 63, 159)); blue
+
+background-image: linear-gradient(40deg, rgb(69, 202, 252), rgb(48, 63, 159));
+background-color: transparent;
