@@ -21,6 +21,8 @@ donut chatrt 2 bg color #e0e6f0
 
 donut chart combination blue shades
 https://www.wrappixel.com/demos/angular-admin-templates/material-angular/minisidebar/dashboards/dashboard1
+
+https://www.wrappixel.com/demos/angular-admin-templates/material-angular/minisidebar/charts/chartistjs
     
 #1e88e5 !important     blue
 #26c6da !important     light blue
