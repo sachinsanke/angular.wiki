@@ -3,7 +3,7 @@
 #0e88f1 blu shade
 
 
-donut chart color
+donut chart color background color: #3d728c
 #a3586d
 #5c4a72
 #f3b05a
