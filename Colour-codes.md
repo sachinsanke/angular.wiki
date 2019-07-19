@@ -54,6 +54,10 @@ great combinations with blue  https://angularexpo.com/material-dashboard/
 #3F51B5   facebook
 #007BB5   instagram
 
+another facebook twitter Instagram color combination
+#2e4688  facebook
+#0076b4 Instagram
+
 
 another blue combination
 
