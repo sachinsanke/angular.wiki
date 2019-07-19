@@ -62,3 +62,12 @@ background-color: rgb(51, 181, 229); or #33b5e5 !important    light blue
 #ff3547 !important     red
 #29b6f6 !important    light blue shade
 #7a6af8    purple
+
+
+adobe xd color scheme
+#2699FB  blue
+#7FC4FD  light blue
+#BCE0FD  light light blue
+#F1F9FF  light light light blue
+#FFFFFF  white
+
